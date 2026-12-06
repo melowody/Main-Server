@@ -1,0 +1,3 @@
+[submodule "src/pages/secret"]
+	path = src/pages/secret
+	url = https://github.com/melowody/Main-Server-Secret.git
